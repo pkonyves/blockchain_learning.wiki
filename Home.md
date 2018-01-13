@@ -18,7 +18,7 @@ Computer science basics for deeper understanding blockchain technology.
     * <https://www.youtube.com/channel/UC5sgoRfoSp3jeX4DEqKLwKg>
 
 ## Books
-* Imran Bashir 2017: Mastering Blockchain - Distributed ledgers, decentralization and smart contracts explained. Packt (ISBN 978-1-78712-544-5)
+* _Imran Bashir 2017: Mastering Blockchain - Distributed ledgers, decentralization and smart contracts explained. Packt (ISBN 978-1-78712-544-5)_
     * 500 page book about types of blockchains, blockchain implementations, technology, theory, Ethereum, Bitcoin, Hyperledger
 
 # Bitcoin
@@ -27,11 +27,11 @@ Computer science basics for deeper understanding blockchain technology.
 * Pluralsight course: <https://www.pluralsight.com/courses/bitcoin-decentralized-technology>
 
 ## Books
-* Pedro Franco 2015: Understanding Bitcoin - Cryptography, engineering, and economics. Wiley (ISBN 9781119019169)
-    Very thorough and well-tought book that explains the fundamentals of Bitcoin in both economic, social and technical terms. Moreover it goes deeper in the technical explanation about transaction types, hashes, cryptographs etc.
-* Conrad Barski and Chris Wilmer 2015: Bitcoin for the befuddled. No starch press (ISBN-13: 978-1-59327-573-0); 
+* _Pedro Franco 2015: Understanding Bitcoin - Cryptography, engineering, and economics. Wiley (ISBN 9781119019169)_
+    * Very thorough and well-tought book that explains the fundamentals of Bitcoin in both economic, social and technical terms. Moreover it goes deeper in the technical explanation about transaction types, hashes, cryptographs etc.
+* _Conrad Barski and Chris Wilmer 2015: Bitcoin for the befuddled. No starch press (ISBN-13: 978-1-59327-573-0); _
     * Appendix B: Bitcoin Programming with BitcoinJ 225
-* Richard Caetano 2015: Learning Bitcoin. Packt (ISBN 978-1-78528-730-5)
+* _Richard Caetano 2015: Learning Bitcoin. Packt (ISBN 978-1-78528-730-5)_
     * Running Bitcoin core node
     * Programming for BitcoinJ
     * Mining
@@ -45,8 +45,8 @@ Computer science basics for deeper understanding blockchain technology.
 * Java and the blockchain: <https://www.youtube.com/watch?v=ea3miXs_P6Y>
 
 ## Books
-* Chris Dannen 2017: Introducing Ethereum and Solidity: Foundations of Cryptocurrency and Blockchain Programming for Beginners. Apress (ISBN-13: 978-1-4842-2534-9)
-* Narayan Prusty 2017: Building Blockchain Projects - Develop real-time practical DApps using Ethereum and JavaScript. Packt (ISBN 978-1-78712-214-7)
+* _Chris Dannen 2017: Introducing Ethereum and Solidity: Foundations of Cryptocurrency and Blockchain Programming for Beginners. Apress (ISBN-13: 978-1-4842-2534-9)_
+* _Narayan Prusty 2017: Building Blockchain Projects - Develop real-time practical DApps using Ethereum and JavaScript. Packt (ISBN 978-1-78712-214-7)_
     * This book is good to have an overview of the Ethereum ecosystem. Unfortunately it's poorly written.
 
 # Hyperledger
