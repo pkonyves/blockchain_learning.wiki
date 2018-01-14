@@ -42,7 +42,11 @@ Computer science basics for deeper understanding blockchain technology.
 * Official Ethereum hello world: <https://www.ethereum.org/greeter>
 * Building your first smart contract: <https://medium.com/crypto-currently/build-your-first-smart-contract-fc36a8ff50ca>
 * Thorough video series about Ethereum programming: <https://www.youtube.com/watch?v=rmtsh7Q7sbE&list=PLV1JDFUtrXpFh85G-Ddyy2kLSafaB9biQ>
+* Smart contract best practices: <https://consensys.github.io/smart-contract-best-practices/>
 * Java and the blockchain: <https://www.youtube.com/watch?v=ea3miXs_P6Y>
+
+## Frameworks and Libraries
+* OpenZeppelin Solidity library: <https://openzeppelin.org/>
 
 ## Books
 * _Chris Dannen 2017: Introducing Ethereum and Solidity: Foundations of Cryptocurrency and Blockchain Programming for Beginners. Apress (ISBN-13: 978-1-4842-2534-9)_
