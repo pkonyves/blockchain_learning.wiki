@@ -29,7 +29,7 @@ Computer science basics for deeper understanding blockchain technology.
 ## Books
 * _Pedro Franco 2015: Understanding Bitcoin - Cryptography, engineering, and economics. Wiley (ISBN 9781119019169)_
     * Very thorough and well-tought book that explains the fundamentals of Bitcoin in both economic, social and technical terms. Moreover it goes deeper in the technical explanation about transaction types, hashes, cryptographs etc.
-* _Conrad Barski and Chris Wilmer 2015: Bitcoin for the befuddled. No starch press (ISBN-13: 978-1-59327-573-0); _
+* _Conrad Barski and Chris Wilmer 2015: Bitcoin for the befuddled. No starch press (ISBN-13: 978-1-59327-573-0);_
     * Appendix B: Bitcoin Programming with BitcoinJ 225
 * _Richard Caetano 2015: Learning Bitcoin. Packt (ISBN 978-1-78528-730-5)_
     * Running Bitcoin core node
