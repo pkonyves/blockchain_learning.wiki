@@ -45,6 +45,9 @@ Computer science basics for deeper understanding blockchain technology.
 * Smart contract best practices: <https://consensys.github.io/smart-contract-best-practices/>
 * Java and the blockchain: <https://www.youtube.com/watch?v=ea3miXs_P6Y>
 
+## Advanced
+* Block data structure: https://ethereum.stackexchange.com/questions/268/ethereum-block-architecture
+
 ## Frameworks and Libraries
 * OpenZeppelin Solidity library: <https://openzeppelin.org/>
 
