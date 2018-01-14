@@ -49,6 +49,7 @@ Computer science basics for deeper understanding blockchain technology.
 * OpenZeppelin Solidity library: <https://openzeppelin.org/>
 
 ## Books
+* Ethereum Frontier book (outdated, updated in 2016): <https://ethereum.gitbooks.io/frontier-guide/content/index.html>
 * _Chris Dannen 2017: Introducing Ethereum and Solidity: Foundations of Cryptocurrency and Blockchain Programming for Beginners. Apress (ISBN-13: 978-1-4842-2534-9)_
 * _Narayan Prusty 2017: Building Blockchain Projects - Develop real-time practical DApps using Ethereum and JavaScript. Packt (ISBN 978-1-78712-214-7)_
     * This book is good to have an overview of the Ethereum ecosystem. Unfortunately it's poorly written.
