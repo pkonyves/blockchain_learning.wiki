@@ -41,6 +41,7 @@ Computer science basics for deeper understanding blockchain technology.
 
 
 # Ethereum
+* **Official Ethereum wiki:** https://github.com/ethereum/wiki/wiki
 * Basic step-by-step hands-on tutorial for truffle framework: <http://truffleframework.com/tutorials/pet-shop>
 * Official Ethereum hello world: <https://www.ethereum.org/greeter>
 * Building your first smart contract: <https://medium.com/crypto-currently/build-your-first-smart-contract-fc36a8ff50ca>
