@@ -5,6 +5,9 @@ Computer science basics for deeper understanding blockchain technology.
 * Information theory: <https://www.khanacademy.org/computing/computer-science/informationtheory#moderninfotheory>
 * Cryptography: <https://www.khanacademy.org/computing/computer-science/cryptography#modern-crypt>
 
+## Advanced
+* Bloom filter used in Ethereum logging: https://en.wikipedia.org/wiki/Bloom_filter
+
 # Blockchain
 ## Basics
 * How to become a blockchain developer crash course: <https://blockgeeks.com/guides/blockchain-developer/>
