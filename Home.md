@@ -28,6 +28,7 @@ Computer science basics for deeper understanding blockchain technology.
 * Official developer guide with comprehensive explanations: <https://bitcoin.org/en/developer-guide>
 * Lot of fundamental information, but outdated: <https://en.bitcoin.it/wiki/Main_Page>
 * Pluralsight course: <https://www.pluralsight.com/courses/bitcoin-decentralized-technology>
+* Bitcoin book online (2nd edition): https://github.com/bitcoinbook/bitcoinbook/blob/second_edition/book.asciidoc
 
 ## Books
 * _Pedro Franco 2015: Understanding Bitcoin - Cryptography, engineering, and economics. Wiley (ISBN 9781119019169)_
